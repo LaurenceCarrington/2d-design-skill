@@ -1,0 +1,724 @@
+{
+  "name": "Studio organiser",
+  "layers": [
+    {
+      "id": "engrave",
+      "name": "Engraved details",
+      "type": "engrave",
+      "color": "#804626"
+    },
+    {
+      "id": "score",
+      "name": "Surface lines",
+      "type": "score",
+      "color": "#2b6991"
+    },
+    {
+      "id": "cut",
+      "name": "Through cuts",
+      "type": "cut",
+      "color": "#a93239"
+    }
+  ],
+  "activeLayerId": "cut",
+  "items": [
+    {
+      "layer": "cut",
+      "generator": "compartment",
+      "params": {
+        "width": 180,
+        "depth": 100,
+        "height": 66,
+        "columns": 3,
+        "rows": 2,
+        "thickness": 3
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "STUDIO",
+      "layer": "engrave",
+      "type": "text",
+      "text": "STUDIO",
+      "size": 10,
+      "x": 69,
+      "y": 26
+    },
+    {
+      "name": "Label border",
+      "layer": "score",
+      "type": "rectangle",
+      "x": 50,
+      "y": 16,
+      "width": 80,
+      "height": 30
+    },
+    {
+      "name": "Rosette petal 1",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            32.64,
+            31.0
+          ],
+          "out": [
+            36.6,
+            33.76
+          ],
+          "in": [
+            36.6,
+            28.24
+          ]
+        },
+        {
+          "at": [
+            42.0,
+            31.0
+          ],
+          "in": [
+            40.2,
+            34.72
+          ],
+          "out": [
+            40.2,
+            27.28
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 2",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            31.86676,
+            32.86676
+          ],
+          "out": [
+            32.71529,
+            37.61852
+          ],
+          "in": [
+            36.61852,
+            33.71529
+          ]
+        },
+        {
+          "at": [
+            38.48528,
+            39.48528
+          ],
+          "in": [
+            34.58205,
+            40.84293
+          ],
+          "out": [
+            39.84293,
+            35.58205
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 3",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            30.0,
+            33.64
+          ],
+          "out": [
+            27.24,
+            37.6
+          ],
+          "in": [
+            32.76,
+            37.6
+          ]
+        },
+        {
+          "at": [
+            30.0,
+            43.0
+          ],
+          "in": [
+            26.28,
+            41.2
+          ],
+          "out": [
+            33.72,
+            41.2
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 4",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            28.13324,
+            32.86676
+          ],
+          "out": [
+            23.38148,
+            33.71529
+          ],
+          "in": [
+            27.28471,
+            37.61852
+          ]
+        },
+        {
+          "at": [
+            21.51472,
+            39.48528
+          ],
+          "in": [
+            20.15707,
+            35.58205
+          ],
+          "out": [
+            25.41795,
+            40.84293
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 5",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            27.36,
+            31.0
+          ],
+          "out": [
+            23.4,
+            28.24
+          ],
+          "in": [
+            23.4,
+            33.76
+          ]
+        },
+        {
+          "at": [
+            18.0,
+            31.0
+          ],
+          "in": [
+            19.8,
+            27.28
+          ],
+          "out": [
+            19.8,
+            34.72
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 6",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            28.13324,
+            29.13324
+          ],
+          "out": [
+            27.28471,
+            24.38148
+          ],
+          "in": [
+            23.38148,
+            28.28471
+          ]
+        },
+        {
+          "at": [
+            21.51472,
+            22.51472
+          ],
+          "in": [
+            25.41795,
+            21.15707
+          ],
+          "out": [
+            20.15707,
+            26.41795
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 7",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            30.0,
+            28.36
+          ],
+          "out": [
+            32.76,
+            24.4
+          ],
+          "in": [
+            27.24,
+            24.4
+          ]
+        },
+        {
+          "at": [
+            30.0,
+            19.0
+          ],
+          "in": [
+            33.72,
+            20.8
+          ],
+          "out": [
+            26.28,
+            20.8
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 8",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            31.86676,
+            29.13324
+          ],
+          "out": [
+            36.61852,
+            28.28471
+          ],
+          "in": [
+            32.71529,
+            24.38148
+          ]
+        },
+        {
+          "at": [
+            38.48528,
+            22.51472
+          ],
+          "in": [
+            39.84293,
+            26.41795
+          ],
+          "out": [
+            34.58205,
+            21.15707
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette centre",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 28.32,
+      "y": 29.32,
+      "width": 3.3600000000000003,
+      "height": 3.3600000000000003,
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 1",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            152.64,
+            31.0
+          ],
+          "out": [
+            156.6,
+            33.76
+          ],
+          "in": [
+            156.6,
+            28.24
+          ]
+        },
+        {
+          "at": [
+            162.0,
+            31.0
+          ],
+          "in": [
+            160.2,
+            34.72
+          ],
+          "out": [
+            160.2,
+            27.28
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 2",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            151.86676,
+            32.86676
+          ],
+          "out": [
+            152.71529,
+            37.61852
+          ],
+          "in": [
+            156.61852,
+            33.71529
+          ]
+        },
+        {
+          "at": [
+            158.48528,
+            39.48528
+          ],
+          "in": [
+            154.58205,
+            40.84293
+          ],
+          "out": [
+            159.84293,
+            35.58205
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 3",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            150.0,
+            33.64
+          ],
+          "out": [
+            147.24,
+            37.6
+          ],
+          "in": [
+            152.76,
+            37.6
+          ]
+        },
+        {
+          "at": [
+            150.0,
+            43.0
+          ],
+          "in": [
+            146.28,
+            41.2
+          ],
+          "out": [
+            153.72,
+            41.2
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 4",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            148.13324,
+            32.86676
+          ],
+          "out": [
+            143.38148,
+            33.71529
+          ],
+          "in": [
+            147.28471,
+            37.61852
+          ]
+        },
+        {
+          "at": [
+            141.51472,
+            39.48528
+          ],
+          "in": [
+            140.15707,
+            35.58205
+          ],
+          "out": [
+            145.41795,
+            40.84293
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 5",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            147.36,
+            31.0
+          ],
+          "out": [
+            143.4,
+            28.24
+          ],
+          "in": [
+            143.4,
+            33.76
+          ]
+        },
+        {
+          "at": [
+            138.0,
+            31.0
+          ],
+          "in": [
+            139.8,
+            27.28
+          ],
+          "out": [
+            139.8,
+            34.72
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 6",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            148.13324,
+            29.13324
+          ],
+          "out": [
+            147.28471,
+            24.38148
+          ],
+          "in": [
+            143.38148,
+            28.28471
+          ]
+        },
+        {
+          "at": [
+            141.51472,
+            22.51472
+          ],
+          "in": [
+            145.41795,
+            21.15707
+          ],
+          "out": [
+            140.15707,
+            26.41795
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 7",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            150.0,
+            28.36
+          ],
+          "out": [
+            152.76,
+            24.4
+          ],
+          "in": [
+            147.24,
+            24.4
+          ]
+        },
+        {
+          "at": [
+            150.0,
+            19.0
+          ],
+          "in": [
+            153.72,
+            20.8
+          ],
+          "out": [
+            146.28,
+            20.8
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette petal 8",
+      "type": "path",
+      "layer": "engrave",
+      "closed": true,
+      "nodes": [
+        {
+          "at": [
+            151.86676,
+            29.13324
+          ],
+          "out": [
+            156.61852,
+            28.28471
+          ],
+          "in": [
+            152.71529,
+            24.38148
+          ]
+        },
+        {
+          "at": [
+            158.48528,
+            22.51472
+          ],
+          "in": [
+            159.84293,
+            26.41795
+          ],
+          "out": [
+            154.58205,
+            21.15707
+          ]
+        }
+      ],
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Rosette centre",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 148.32,
+      "y": 29.32,
+      "width": 3.3600000000000003,
+      "height": 3.3600000000000003,
+      "fill": {
+        "color": "#82431f",
+        "opacity": 1
+      }
+    }
+  ]
+}

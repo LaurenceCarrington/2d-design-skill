@@ -1,0 +1,244 @@
+{
+  "name": "Tempo • clock face and decorative gears",
+  "layers": [
+    {
+      "id": "engrave",
+      "name": "Engraved details",
+      "type": "engrave",
+      "color": "#804626"
+    },
+    {
+      "id": "score",
+      "name": "Surface lines",
+      "type": "score",
+      "color": "#2b6991"
+    },
+    {
+      "id": "cut",
+      "name": "Through cuts",
+      "type": "cut",
+      "color": "#a93239"
+    }
+  ],
+  "activeLayerId": "cut",
+  "items": [
+    {
+      "layer": "cut",
+      "generator": "clock",
+      "params": {
+        "diameter": 240,
+        "hole": 8
+      },
+      "x": 0,
+      "y": 0,
+      "marks": "score"
+    },
+    {
+      "name": "Outer rim",
+      "layer": "score",
+      "type": "circle",
+      "x": 3,
+      "y": 3,
+      "width": 234,
+      "height": 234
+    },
+    {
+      "name": "Inner ring",
+      "layer": "score",
+      "type": "circle",
+      "x": 48,
+      "y": 48,
+      "width": 144,
+      "height": 144
+    },
+    {
+      "name": "TEMPO",
+      "layer": "engrave",
+      "type": "text",
+      "text": "TEMPO",
+      "size": 9,
+      "x": 101,
+      "y": 62
+    },
+    {
+      "name": "Dial stud 1",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 184.0,
+      "y": 118.0,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 2",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 175.15767664977295,
+      "y": 151.0,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 3",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 151.0,
+      "y": 175.15767664977295,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 4",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 118.0,
+      "y": 184.0,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 5",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 85.00000000000001,
+      "y": 175.15767664977295,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 6",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 60.84232335022705,
+      "y": 151.0,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 7",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 52.0,
+      "y": 118.00000000000001,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 8",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 60.84232335022704,
+      "y": 85.00000000000001,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 9",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 84.99999999999997,
+      "y": 60.84232335022707,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 10",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 117.99999999999999,
+      "y": 52.0,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 11",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 151.0,
+      "y": 60.842323350227055,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "name": "Dial stud 12",
+      "layer": "engrave",
+      "type": "circle",
+      "x": 175.15767664977292,
+      "y": 84.99999999999997,
+      "width": 4,
+      "height": 4,
+      "fill": {
+        "color": "#934323",
+        "opacity": 1
+      }
+    },
+    {
+      "layer": "cut",
+      "generator": "gear",
+      "params": {
+        "teeth": 24,
+        "module": 2,
+        "bore": 6
+      },
+      "x": 260,
+      "y": 18,
+      "name": "Decorative gear 1"
+    },
+    {
+      "layer": "cut",
+      "generator": "gear",
+      "params": {
+        "teeth": 18,
+        "module": 2,
+        "bore": 6
+      },
+      "x": 325,
+      "y": 18,
+      "name": "Decorative gear 2"
+    }
+  ]
+}

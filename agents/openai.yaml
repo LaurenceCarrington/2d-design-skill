@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D Design"
+  short_description: "Create editable, layered 2D Design project files"
+  default_prompt: "Use $2d-design-skill to make a detailed, editable 2D Design JSON project from my brief."

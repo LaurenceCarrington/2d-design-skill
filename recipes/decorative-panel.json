@@ -1,0 +1,69 @@
+{
+  "name": "Cellular screen",
+  "layers": [
+    {
+      "id": "score",
+      "name": "Surface lines",
+      "type": "score",
+      "color": "#2b6991"
+    },
+    {
+      "id": "cut",
+      "name": "Through cuts",
+      "type": "cut",
+      "color": "#a93239"
+    }
+  ],
+  "activeLayerId": "cut",
+  "items": [
+    {
+      "layer": "cut",
+      "generator": "voronoi",
+      "params": {
+        "width": 260,
+        "height": 150,
+        "border": 15,
+        "cells": 36,
+        "web": 3,
+        "seed": 730
+      },
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "Fine edge",
+      "layer": "score",
+      "type": "rectangle",
+      "x": 5,
+      "y": 5,
+      "width": 250,
+      "height": 140
+    },
+    {
+      "name": "Mounting holes",
+      "layer": "cut",
+      "type": "circle",
+      "x": 8,
+      "y": 8,
+      "width": 4,
+      "height": 4,
+      "repeat": {
+        "count": 2,
+        "dx": 240
+      }
+    },
+    {
+      "name": "Mounting holes",
+      "layer": "cut",
+      "type": "circle",
+      "x": 8,
+      "y": 138,
+      "width": 4,
+      "height": 4,
+      "repeat": {
+        "count": 2,
+        "dx": 240
+      }
+    }
+  ]
+}

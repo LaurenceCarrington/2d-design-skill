@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "2D Design generated projects \u2014 structural subset",
+  "description": "Use the editor reader for full validation.",
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "format",
+    "unit",
+    "version",
+    "name",
+    "activeLayerId",
+    "layers",
+    "objects"
+  ],
+  "properties": {
+    "format": {
+      "const": "2d-design"
+    },
+    "unit": {
+      "const": "mm"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "activeLayerId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/layer"
+      },
+      "minItems": 1
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/shape"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "object",
+      "required": [
+        "x",
+        "y"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        }
+      }
+    },
+    "bounds": {
+      "type": "object",
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "shape": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "layerId",
+        "type",
+        "rotation",
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "rectangle",
+            "circle",
+            "ellipse",
+            "heart",
+            "polygon",
+            "star",
+            "arc",
+            "text",
+            "path"
+          ]
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "in": {
+                "$ref": "#/$defs/point"
+              },
+              "out": {
+                "$ref": "#/$defs/point"
+              }
+            }
+          },
+          "minItems": 2
+        },
+        "closed": {
+          "type": "boolean"
+        },
+        "basis": {
+          "$ref": "#/$defs/bounds"
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 64
+        },
+        "arcStart": {
+          "type": "number"
+        },
+        "arcSweep": {
+          "type": "number"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fontId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fontSize": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "contours": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "x",
+                "y"
+              ],
+              "properties": {
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "in": {
+                  "$ref": "#/$defs/point"
+                },
+                "out": {
+                  "$ref": "#/$defs/point"
+                }
+              }
+            },
+            "minItems": 2
+          },
+          "minItems": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "polygon",
+                  "star"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "count"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "arc"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "arcStart",
+              "arcSweep"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "path"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "basis",
+              "nodes",
+              "closed"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "text"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "basis",
+              "text",
+              "fontId",
+              "fontSize",
+              "contours"
+            ]
+          }
+        }
+      ]
+    },
+    "layer": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "artwork",
+            "cut",
+            "score",
+            "engrave"
+          ]
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "locked": {
+          "type": "boolean"
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
